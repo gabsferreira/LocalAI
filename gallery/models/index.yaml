@@ -8867,7 +8867,7 @@
     files:
       - filename: ds4flash.gguf
         uri: https://huggingface.co/unsloth/DeepSeek-V4-Flash-Vision-Exp-GGUF
-        sha256: 61bc7bf68cd68f4e11b8067cdca372e919f661135974fd6f481305ba63130255
+        sha256: bd47beeb11293821d7013fde705b36db590809bb6b48e27ac98e5a13da65ad2b
     overrides:
       backend: ds4
       function:
@@ -35553,7 +35553,7 @@
     files:
       - filename: kokoro-int8-multi-lang-v1_0.tar.bz2
         uri: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_0.tar.bz2
-        sha256: 72c347230107ef8a31098ec4d468a605244beef5f1ed00db97efa13518800653
+        sha256: 986f8279096a8feeba7debbb229c9d878cb52caed46ad53279b2a0557bf121d7
     overrides:
       known_usecases:
         - tts
@@ -80195,8 +80195,8 @@
     url: github:mudler/LocalAI/gallery/virtual.yaml@master
     files:
       - filename: llama-cpp/models/mudler/NVIDIA-Nemotron-3-Super-120B-A12B-APEX-GGUF/Nemotron-3-Super-120B-A12B-APEX-I-Mini.gguf
-        sha256: e0f4cf9c14ff81537cae1f6fd5cc7b098726ae3ed5dce913b69ee789cb88d60e
         uri: https://huggingface.co/mudler/NVIDIA-Nemotron-3-Super-120B-A12B-APEX-GGUF/resolve/main/Nemotron-3-Super-120B-A12B-APEX-I-Mini.gguf
+        sha256: 3e6fbe38a87305b4772a2bf01cd7f04413b2db5d9321b42c95f797c9025b7285
     overrides:
       backend: llama-cpp
       known_usecases:
